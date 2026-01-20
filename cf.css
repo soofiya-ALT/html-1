@@ -1,0 +1,40 @@
+body{
+    margin-left: 200px;
+    perspective: 500px;
+}
+#main{
+    height: 500px;
+    width: 300px;
+    position: relative;
+    margin: 10x auto;
+    transform-style: preserve-3d;
+    transition: 3s;
+}
+#card1{
+    height: 50%;
+    width: 100%;
+    position: absolute;
+    z-index: 7;
+    backface-visibility: hidden;
+    
+   
+
+}
+img{
+    height: 300px;
+    width: 300px;
+
+}
+#card2{
+    height: 300px ;
+    width: 300px;
+    background-color: bisque;
+    position: absolute;
+    z-index: 3;
+    transform: rotateY(180deg);
+
+   
+}
+#main:hover{
+    transform: rotateY(180deg);
+}
